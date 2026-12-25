@@ -10,7 +10,7 @@
 <meta property="og:url" content="https://nomuladheeraj.github.io/dheeraj-priyanka-wedding/nomula-wedding/">
 <meta property="og:image" content="https://nomuladheeraj.github.io/dheeraj-priyanka-wedding/nomula-wedding/thumb.jpg">
 <link rel="artifact-thumbnail" href="thumb.jpg">
-<meta name="claude:search" content="An animated South Indian Telugu wedding invitation website. Guests ring a brass temple bell before a lit gopuram, then glide through opening carved temple doors and down a lamp-lit pillared corridor to a decorated wedding mandapam. Below: the bride-and-groom cloth reveal, a countdown to the muhurtham, talambralu confetti and engagement photos, with nadaswaram-style music.">
+<meta name="claude:search" content="An animated South Indian Telugu wedding invitation website. Guests ring a brass temple bell before a lit gopuram, then glide through opening carved temple doors and down a lamp-lit pillared corridor to a decorated wedding mandapam. Below: the bride-and-groom cloth reveal, a countdown to the muhurtham, talambralu confetti and engagement photos, with background music.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Tiro+Telugu&display=swap" rel="stylesheet">
@@ -197,7 +197,7 @@ button{font:inherit;cursor:pointer}
       <div class="pw"><div class="cloth" aria-hidden="true"><div>
         <svg viewBox="0 0 70 70"><g fill="none" stroke="#b30f27" stroke-width="3"><circle cx="35" cy="35" r="30"/><path d="M35 8c10 14 10 40 0 54M35 8c-10 14-10 40 0 54M8 35c14-10 40-10 54 0M8 35c14 10 40 10 54 0"/></g><circle cx="35" cy="35" r="5" fill="#b30f27"/></svg>
         <div class="te">జీలకర్ర బెల్లం</div><small data-i="t_small">Scroll to lower the tera</small></div></div>
-      <div class="photo"><img src="photos/garland.jpg" alt="Dheeraj and Lakshmi Priyanka exchanging garlands at their engagement"></div></div>
+      <div class="photo"><img src="../assets/couple-garland.jpg" alt="Dheeraj and Lakshmi Priyanka exchanging garlands at their engagement"></div></div>
       <div class="label" data-i="t_label">Sumuhurtham · 7:11 PM</div>
       <div class="sub" data-i="t_sub">Thursday, 31 December 2026 — the auspicious moment of jeelakarra bellam</div>
     </div>
@@ -239,8 +239,8 @@ button{font:inherit;cursor:pointer}
       <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div data-i="w_r2"><b>7:11 PM</b>Sumuhurtham (jeelakarra bellam)</div></div>
       <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22s7-7.2 7-12a7 7 0 1 0-14 0c0 4.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><div data-i="w_r3"><b>B Convention Center</b>Jaggayyapeta</div></div>
       <div class="btns">
-        <a class="btn" href="https://maps.app.goo.gl/zYyiWTj64C56qyBz5" target="_blank" rel="noopener" data-i="w_dir">Get directions</a>
-        <a class="btn alt" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Dheeraj%20%26%20Lakshmi%20Priyanka%20Wedding&amp;dates=20261231T134100Z/20261231T170000Z&amp;location=B%20Convention%20Center%2C%20Jaggayyapeta&amp;details=Sumuhurtham%20at%207%3A11%20PM.%20Directions%3A%20https%3A%2F%2Fmaps.app.goo.gl%2FzYyiWTj64C56qyBz5" target="_blank" rel="noopener" data-i="w_cal">Add to calendar</a>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=B+Convention+Center%2C+Jaggayyapeta" target="_blank" rel="noopener" data-i="w_dir">Get directions</a>
+        <a class="btn alt" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Wedding+of+Dheeraj+%26+Lakshmi+Priyanka&amp;dates=20261231T134100Z%2F20261231T180000Z&amp;details=Muhurtham+at+7%3A11+PM+IST.&amp;location=B+Convention+Center%2C+Jaggayyapeta" target="_blank" rel="noopener" data-i="w_cal">Add to calendar</a>
       </div>
     </div>
   </div>
@@ -340,7 +340,6 @@ button{font:inherit;cursor:pointer}
 .strip img{height:100%;width:auto;transition:transform 6s ease}
 .strip figure:hover img{transform:scale(1.07)}
 .strip figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;background:linear-gradient(transparent,#2a0409e6);font-family:Cinzel,serif;font-size:15px;color:#fff2d6}
-.note{font-size:14px;color:#f3cf6b99;margin:4px 20px 0}
 #lb{position:fixed;inset:0;z-index:60;background:#120205f2;display:none;place-items:center;padding:20px}
 #lb.on{display:grid}
 #lb img{max-height:86vh;max-width:94vw;border:3px solid var(--gold);border-radius:10px}
@@ -352,7 +351,6 @@ button{font:inherit;cursor:pointer}
     <div class="nav"><button id="prev" aria-label="Previous photo">‹</button><button id="next" aria-label="Next photo">›</button></div>
   </div>
   <div class="strip" id="strip" tabindex="0" aria-label="Engagement photos"></div>
-  <p class="note wrap" data-i="g_note">Preview photos; full-quality versions coming soon.</p>
   <div id="lb" role="dialog" aria-label="Photo"><img alt=""><button aria-label="Close">×</button></div>
 </section>
 
@@ -364,7 +362,8 @@ footer p{margin:14px auto 0;max-width:560px}
 footer .te{color:var(--gold2);font-size:20px;margin-top:22px}
 </style>
 <footer>
-  <div class="script">Dheeraj &amp; Lakshmi</div>
+  <div class="script">Dheeraj &amp; Priyanka</div>
+  <p>#priyamainaDheeru</p>
   <p data-i="f_p1">Your presence is the greatest gift. We look forward to celebrating with you.</p>
   <p data-i="f_p2"><b style="color:#fff2d6">With best compliments from the Nomula family, relatives &amp; friends</b></p>
   <div class="te">మీ రాక మా ఆనందాన్ని రెట్టింపు చేస్తుంది</div>
@@ -377,6 +376,7 @@ footer .te{color:var(--gold2);font-size:20px;margin-top:22px}
 #music.on svg{animation:spin 6s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 #music:focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
+#music-error:not(:empty){position:fixed;right:16px;bottom:76px;z-index:40;max-width:min(240px,calc(100vw - 32px));margin:0;padding:8px 12px;border-radius:8px;background:var(--m);color:var(--cream)}
 #fx{position:fixed;inset:0;z-index:45;pointer-events:none;width:100%;height:100%}
 .petal{position:fixed;top:-30px;z-index:30;width:14px;height:10px;border-radius:60% 0 60% 0;pointer-events:none;animation:fall linear forwards;opacity:.85}
 @keyframes fall{to{transform:translate(var(--dx),110vh) rotate(720deg)}}
@@ -390,6 +390,8 @@ html[lang=te] .jb h1{line-height:1.4}
 html[lang=te] .intro,html[lang=te] .lead,html[lang=te] .sub,html[lang=te] .cd-note,html[lang=te] #sap .head p{font-style:normal}
 </style>
 <button id="lang" aria-label="Switch language">తెలుగు</button>
+<audio id="weddingMusic" src="../assets/wedding-music.mp3" preload="none" loop></audio>
+<p id="music-error" role="status"></p>
 <button id="music" aria-label="Play music" aria-pressed="false"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 18V5l11-2v13" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></button>
 <canvas id="fx" aria-hidden="true"></canvas>
 
@@ -435,7 +437,6 @@ const T = {
   tl_b: 'తలంబ్రాలు కురిపించండి',
   g_h: 'శాశ్వత బంధానికి ముందు క్షణాలు',
   g_p: 'ప్రేమతో, మా నిశ్చితార్థ జ్ఞాపకాలు',
-  g_note: 'ప్రివ్యూ ఫోటోలు; పూర్తి నాణ్యత ఫోటోలు త్వరలో.',
   f_p1: 'మీ రాకే మాకు గొప్ప కానుక. మీతో కలిసి వేడుక జరుపుకోవాలని ఎదురుచూస్తున్నాం.',
   w_note: '31 డిసెంబర్ 2026, రాత్రి 7:11 (IST) వరకు',
   f_p2: '<b style="color:#fff2d6">నోముల వారి కుటుంబం, బంధుమిత్రుల శుభాకాంక్షలతో</b>'
@@ -587,11 +588,11 @@ cd(); setInterval(cd, 1000);
 
 /* ---------- gallery ---------- */
 const photos = [
-  ['entry.jpg', 'The grand entry', 'ఘన ప్రవేశం'], ['promise.jpg', 'A promise, held close', 'చేతిలో చేయి, ఒక వాగ్దానం'], ['walkin.jpg', 'Walking in, together', 'కలిసి అడుగులు'],
-  ['sweet.jpg', 'A sweet beginning', 'తీయని ఆరంభం'], ['garland.jpg', 'Promise sealed with flowers', 'పూలమాలలతో ముడిపడిన బంధం'], ['cartoon.jpg', 'How it began', 'ఇలా మొదలైంది']
+  ['grand-entry-new.jpg', 'The grand entry', 'ఘన ప్రవేశం'], ['ring-exchange.jpg', 'A promise, held close', 'చేతిలో చేయి, ఒక వాగ్దానం'], ['walk-in.jpg', 'Walking in, together', 'కలిసి అడుగులు'],
+  ['cake-cutting.jpg', 'A sweet beginning', 'తీయని ఆరంభం'], ['couple-garland.jpg', 'Promise sealed with flowers', 'పూలమాలలతో ముడిపడిన బంధం'], ['illustrated-couple.jpg', 'How it began', 'ఇలా మొదలైంది']
 ];
 const strip = document.getElementById('strip');
-window.renderGallery = () => { strip.innerHTML = photos.map(([f, c, t]) => `<figure><img src="photos/${f}" alt="${c}" loading="lazy"><figcaption>${tr(c, t)}</figcaption></figure>`).join(''); };
+window.renderGallery = () => { strip.innerHTML = photos.map(([f, c, t]) => `<figure><img src="../assets/${f}" alt="${tr(c, t)}" loading="lazy"><figcaption>${tr(c, t)}</figcaption></figure>`).join(''); };
 renderGallery();
 const go = dir => strip.scrollBy({ left: dir * Math.min(strip.clientWidth * .8, 500), behavior: 'smooth' });
 document.getElementById('prev').onclick = () => go(-1);
@@ -602,76 +603,35 @@ strip.addEventListener('click', e => { const im = e.target.closest('figure')?.qu
 lb.addEventListener('click', () => lb.classList.remove('on'));
 addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('on'); });
 
-/* ---------- music: synthesized nadaswaram-style melody in raga Mohanam ---------- */
-let ac = null, master = null, playing = false, timer = 0, nextT = 0, step = 0, bar = 0;
-const SA = 293.66, R = { '-2': .75, '-1': 5 / 6, 0: 1, 1: 9 / 8, 2: 5 / 4, 3: 1.5, 4: 5 / 3, 5: 2, 6: 9 / 4, 7: 2.5 };
-const tune = [[3,1],[4,.5],[5,.5],[4,1],[3,.5],[2,.5],[3,2],[2,.5],[3,.5],[4,.5],[3,.5],[2,1],[1,.5],[0,.5],[1,2],
-  [2,.5],[3,.5],[4,1],[5,1],[6,.5],[5,.5],[4,.5],[3,.5],[4,2],[3,.5],[2,.5],[1,.5],[2,.5],[0,3]];
-const BEAT = .52;
-const setup = () => {
-  ac = new (window.AudioContext || window.webkitAudioContext)();
-  master = ac.createGain(); master.gain.value = 0;
-  const comp = ac.createDynamicsCompressor(); master.connect(comp); comp.connect(ac.destination);
-  const len = ac.sampleRate * 2.6, ir = ac.createBuffer(2, len, ac.sampleRate);
-  for (let c = 0; c < 2; c++) { const d = ir.getChannelData(c); for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / len) ** 2.6; }
-  const rev = ac.createConvolver(); rev.buffer = ir; const wet = ac.createGain(); wet.gain.value = .35;
-  master.rev = ac.createGain(); master.rev.connect(rev); rev.connect(wet); wet.connect(master);
-};
-const out = (node, dry = 1, w = .6) => { const g = ac.createGain(); g.gain.value = dry; node.connect(g); g.connect(master); const r = ac.createGain(); r.gain.value = w; node.connect(r); r.connect(master.rev); };
-const pluck = (f, t, v = .12) => { // tanpura
-  const o = ac.createOscillator(), fl = ac.createBiquadFilter(), g = ac.createGain();
-  o.type = 'sawtooth'; o.frequency.value = f; fl.type = 'lowpass'; fl.frequency.value = 1100; fl.Q.value = 3;
-  g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(v, t + .02); g.gain.exponentialRampToValueAtTime(.001, t + 2.6);
-  o.connect(fl); fl.connect(g); out(g, .8, .5); o.start(t); o.stop(t + 2.7);
-};
-const reed = (f, t, d, prev) => { // nadaswaram-like reed with gamaka slide
-  const o = ac.createOscillator(), o2 = ac.createOscillator(), bp = ac.createBiquadFilter(), lp = ac.createBiquadFilter(), g = ac.createGain(), lfo = ac.createOscillator(), lg = ac.createGain();
-  o.type = 'sawtooth'; o2.type = 'square'; o2.detune.value = 6;
-  const start = prev || f; o.frequency.setValueAtTime(start, t); o.frequency.exponentialRampToValueAtTime(f, t + .09);
-  o2.frequency.setValueAtTime(start, t); o2.frequency.exponentialRampToValueAtTime(f, t + .09);
-  lfo.frequency.value = 5.4; lg.gain.value = f * .006; lfo.connect(lg); lg.connect(o.frequency); lg.connect(o2.frequency);
-  bp.type = 'bandpass'; bp.frequency.value = 1400; bp.Q.value = 1.4; lp.type = 'lowpass'; lp.frequency.value = 3200;
-  const m = ac.createGain(); m.gain.value = .5; o.connect(bp); o2.connect(m); m.connect(bp); bp.connect(lp); lp.connect(g);
-  g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.16, t + .05); g.gain.setValueAtTime(.16, t + d - .08); g.gain.linearRampToValueAtTime(0, t + d);
-  out(g, .7, .7); [o, o2, lfo].forEach(x => { x.start(t); x.stop(t + d + .05); });
-};
-const bell = t => {
-  [[1, .18], [2.76, .07], [5.4, .04]].forEach(([k, v]) => {
-    const o = ac.createOscillator(), g = ac.createGain(); o.type = 'sine'; o.frequency.value = 1174 * k;
-    g.gain.setValueAtTime(v, t); g.gain.exponentialRampToValueAtTime(.0008, t + 3.2); o.connect(g); out(g, .6, .9); o.start(t); o.stop(t + 3.3);
-  });
-};
-let prevF = 0;
-const sched = () => {
-  while (nextT < ac.currentTime + .6) {
-    const [deg, b] = tune[step], d = b * BEAT, f = SA * R[deg];
-    reed(f, nextT, d, prevF); prevF = f;
-    if (step === 0) { bell(nextT); bar++; }
-    nextT += d; step = (step + 1) % tune.length;
-  }
-};
-let droneT = 0;
-const drone = () => {
-  while (droneT < ac.currentTime + .8) {
-    [SA / 2 * 1.5, SA, SA, SA / 2].forEach((f, i) => pluck(f, droneT + i * .55));
-    droneT += 2.2;
-  }
-};
+/* ---------- music ---------- */
+const music = document.getElementById('weddingMusic');
 const btn = document.getElementById('music');
-const play = async on => {
-  try {
-    if (!ac) setup();
-    if (on) {
-      await ac.resume(); nextT = droneT = ac.currentTime + .1;
-      master.gain.cancelScheduledValues(ac.currentTime); master.gain.linearRampToValueAtTime(.75, ac.currentTime + 1.5);
-      timer = setInterval(() => { sched(); drone(); }, 150);
-    } else {
-      clearInterval(timer); master.gain.linearRampToValueAtTime(0, ac.currentTime + .6);
-    }
-    playing = on; btn.classList.toggle('on', on); btn.setAttribute('aria-pressed', on); btn.setAttribute('aria-label', on ? 'Pause music' : 'Play music');
-  } catch (e) { btn.style.display = 'none'; }
+const musicError = document.getElementById('music-error');
+const syncMusic = () => {
+  const playing = !music.paused && !music.error;
+  btn.classList.toggle('on', playing);
+  btn.setAttribute('aria-pressed', playing);
+  btn.setAttribute('aria-label', playing ? tr('Pause music', 'సంగీతాన్ని ఆపండి') : tr('Play music', 'సంగీతాన్ని వినండి'));
 };
-btn.addEventListener('click', () => play(!playing));
+const playMusic = async () => {
+  musicError.textContent = '';
+  try {
+    await music.play();
+  } catch (error) {
+    if (error.name === 'AbortError' && music.paused) return;
+    console.error('Could not play the invitation music.', error);
+    musicError.textContent = tr('Could not play the music. Tap Play to try again.', 'సంగీతం వినిపించలేదు. మళ్లీ ప్రయత్నించండి.');
+    syncMusic();
+  }
+};
+music.addEventListener('play', syncMusic);
+music.addEventListener('pause', syncMusic);
+document.getElementById('lang').addEventListener('click', syncMusic);
+syncMusic();
+btn.addEventListener('click', () => {
+  if (music.paused) playMusic();
+  else music.pause();
+});
 
 /* ---------- temple journey ---------- */
 const jr = document.getElementById('jr'), hero = document.getElementById('hero');
@@ -688,31 +648,33 @@ const finish = () => {
   setTimeout(() => jr.classList.add('gone'), 1700);
   setInterval(petal, 1400);
 };
-const ringSound = () => {
+const ringSound = async () => {
   try {
-    if (!ac) setup();
-    ac.resume();
+    const ac = new (window.AudioContext || window.webkitAudioContext)();
+    await ac.resume();
     [0, .62, 1.3].forEach((dt, n) => {
       const t = ac.currentTime + .05 + dt, base = 640;
       [[1, .22], [2.01, .1], [2.76, .09], [3.9, .05], [5.4, .035], [6.8, .02]].forEach(([k, v]) => {
         const o = ac.createOscillator(), g = ac.createGain(); o.type = 'sine'; o.frequency.value = base * k * (1 + n * .001);
         g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(v * (1 - n * .25) * 1.4, t + .004); g.gain.exponentialRampToValueAtTime(.0005, t + 5 / Math.sqrt(k));
-        o.connect(g); g.connect(ac.destination); const r = ac.createGain(); r.gain.value = .5; g.connect(r); r.connect(master.rev); o.start(t); o.stop(t + 6);
+        o.connect(g); g.connect(ac.destination); o.start(t); o.stop(t + 6);
       });
     });
-    master.gain.value = Math.max(master.gain.value, .0001);
-  } catch (e) {}
+    setTimeout(() => ac.close().catch(error => console.warn('Could not close the temple bell audio.', error)), 7500);
+  } catch (error) {
+    console.warn('Could not play the temple bell.', error);
+  }
 };
 const enter = async () => {
   if (started) return; started = true;
-  if (RM) { play(true); finish(); return; }
+  playMusic();
+  if (RM) { finish(); return; }
   jr.classList.add('going');
   $('jb').classList.add('out');
   ringSound();
   const bell = $('bell');
   bell.style.animation = 'none';
   bell.animate([{ transform: 'rotate(0)' }, { transform: 'rotate(24deg)' }, { transform: 'rotate(-18deg)' }, { transform: 'rotate(13deg)' }, { transform: 'rotate(-8deg)' }, { transform: 'rotate(4deg)' }, { transform: 'rotate(0)' }], { duration: 2400, easing: 'ease-out' });
-  setTimeout(() => play(true), 1400);
   await wait(1500);
   bell.animate([{ transform: 'translateY(0)', opacity: 1 }, { transform: 'translateY(-110%)', opacity: 0 }], { duration: 1300, easing: 'ease-in', fill: 'forwards' });
   // glide toward the gopuram entrance
@@ -748,7 +710,7 @@ const enter = async () => {
 };
 $('bell').addEventListener('click', enter);
 $('ring').addEventListener('click', enter);
-$('skip').addEventListener('click', () => { if (!playing) play(true); finish(); });
+$('skip').addEventListener('click', () => { if (!started && music.paused) playMusic(); finish(); });
 }
 </script>
 </body>
