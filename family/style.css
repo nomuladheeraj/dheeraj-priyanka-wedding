@@ -139,7 +139,6 @@ body.js .cover { display: flex; }
 .open-invitation:hover, .blessing-button:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(223,184,108,.24); }
 .open-invitation svg { width: 17px; fill: none; stroke: currentColor; stroke-width: 1.5; transition: transform .2s ease; }
 .open-invitation:hover svg { transform: translateX(4px); }
-.cover-hint { margin: 11px 0 0; color: rgba(247,241,228,.76); font-size: 13px; font-style: italic; }
 .cover-place { position: absolute; top: calc(100% + 6vh); left: 0; width: 100%; color: rgba(243,217,150,.8); font: 500 9px/1.5 var(--caps); letter-spacing: .18em; text-transform: uppercase; }
 .cover-place span { padding: 0 6px; }
 .cover.open .cover-panel-left { transform: translateX(-102%); }
@@ -220,6 +219,8 @@ body.js .cover { display: flex; }
 .welcome-names span { padding: 0 8px; color: var(--gold); font-family: var(--serif); font-style: italic; }
 .welcome-note { margin: 3px 0 30px; color: rgba(247,241,228,.74); font-size: 18px; font-style: italic; }
 .text-link { display: inline-flex; align-items: center; gap: 14px; padding-bottom: 5px; border-bottom: 1px solid rgba(223,184,108,.6); color: var(--gold-light); font: 500 9px/1.5 var(--caps); letter-spacing: .14em; text-decoration: none; text-transform: uppercase; }
+.welcome-actions { display: flex; flex-wrap: wrap; gap: 0 20px; }
+.welcome-actions .text-link { min-height: 44px; }
 .text-link span { font-size: 17px; transition: transform .2s ease; }
 .text-link:hover span { transform: translateY(3px); }
 .welcome-portrait {
@@ -354,7 +355,7 @@ body.opened .welcome-portrait.is-visible::after { animation: gold-sweep 7s ease-
 .photo-card:hover img { filter: brightness(1.08); transform: scale(1.045); }
 .photo-card-feature { grid-column: span 2; grid-row: span 2; }
 .photo-card:nth-child(2) { grid-row: span 2; }
-.illustration-card { cursor: default; }
+.photo-card-origin img { object-position: center 15%; }
 .photo-dialog { position: fixed; width: min(92vw, 960px); max-width: none; max-height: 90vh; padding: 18px; border: 1px solid var(--gold); color: var(--ivory); background: #082823; box-shadow: 0 25px 90px rgba(0,0,0,.65); }
 .photo-dialog::backdrop { background: rgba(2,15,12,.84); backdrop-filter: blur(5px); }
 .photo-dialog img { max-width: 100%; max-height: calc(85vh - 70px); margin: 0 auto; object-fit: contain; }
@@ -384,6 +385,7 @@ body.js .deepalu.is-visible svg:nth-child(5) { transition-delay: .6s; }
 .wedding-hashtag { margin: -14px 0 24px; color: rgba(243,217,150,.75); font: 500 9px/1.5 var(--caps); letter-spacing: .16em; }
 .blessing-button { position: relative; z-index: 1; }
 .blessing-response { margin: 12px 0 0; color: rgba(247,241,228,.68); font-size: 13px; font-style: italic; }
+.blessing-response:empty { margin: 0; }
 .talambralu-rain { position: fixed; inset: 0; z-index: 260; overflow: hidden; pointer-events: none; }
 .rice-grain { position: absolute; width: 10px; height: 5px; border-radius: 50%; background: linear-gradient(#ffd75a, #e8a915); box-shadow: 0 0 6px rgba(242,194,58,.65); opacity: 0; animation: rice-fall var(--dur, 3s) cubic-bezier(.35,.1,.6,1) forwards; }
 .rice-grain.burst { animation-name: rice-burst; animation-timing-function: cubic-bezier(.15,.7,.4,1); }
@@ -453,6 +455,20 @@ body.js .ritual-card:nth-child(2), body.js .photo-card:nth-child(2) { transition
 body.js .ritual-card:nth-child(3), body.js .photo-card:nth-child(3) { transition-delay: .16s; }
 body.js .ritual-card:nth-child(4), body.js .photo-card:nth-child(4) { transition-delay: .24s; }
 
+.events { padding: clamp(75px, 10vw, 120px) max(8vw, 24px); background: #0c302a; }
+.event-list { max-width: 760px; margin: 0 auto; padding: 0; list-style: none; }
+.event-item { display: grid; grid-template-columns: 92px 1fr; gap: 26px; padding: 24px 0; border-bottom: 1px solid rgba(223,184,108,.22); }
+.event-item:first-child { border-top: 1px solid rgba(223,184,108,.22); }
+.event-date { display: grid; align-content: start; justify-items: center; padding-top: 4px; }
+.event-date strong { color: var(--gold-light); font: 400 48px/1 var(--serif); }
+.event-date span { margin-top: 4px; color: rgba(247,241,228,.66); font: 500 8px/1.5 var(--caps); letter-spacing: .14em; text-transform: uppercase; white-space: nowrap; }
+.event-body h3 { margin: 0; color: var(--ivory); font: 500 clamp(25px, 3vw, 31px)/1.15 var(--serif); }
+.event-body h3 span { margin-left: 8px; color: var(--gold); font: 400 .62em/1 "Noto Serif Telugu", var(--serif); }
+.event-meta { margin: 6px 0 6px; color: var(--gold); font: 500 9px/1.5 var(--caps); letter-spacing: .12em; text-transform: uppercase; }
+.event-body p:last-child { margin: 0; color: rgba(247,241,228,.72); font-size: 17px; }
+.event-item-main { position: relative; margin: 0 -18px; padding-right: 18px; padding-left: 18px; background: rgba(223,184,108,.08); }
+.event-item-main .event-body h3 { color: var(--gold-light); }
+
 @media (max-width: 760px) {
   .welcome { min-height: 0; grid-template-columns: 1fr; gap: 46px; padding: 104px 8vw 92px; }
   .welcome-copy { max-width: 580px; }
@@ -478,6 +494,9 @@ body.js .ritual-card:nth-child(4), body.js .photo-card:nth-child(4) { transition
   .sitebar nav a { font-size: 7px; letter-spacing: .05em; }
   .nav-date { display: none; }
   .vertical-note { display: none; }
+  .event-item { grid-template-columns: 62px 1fr; gap: 16px; }
+  .event-date strong { font-size: 38px; }
+  .event-body h3 span { display: block; margin: 5px 0 0; }
   .welcome { padding-top: 96px; }
   .hero-toranam { height: 64px; }
   .hero-toranam .leaf { height: 40px; }
@@ -510,6 +529,12 @@ body.js .ritual-card:nth-child(4), body.js .photo-card:nth-child(4) { transition
   .cover-content { padding-top: 40px; }
   .cover-diya { width: 52px; height: 52px; margin-top: 12px; }
   .cover-place { position: static; margin-bottom: 0; }
+}
+@media (max-height: 440px) {
+  .cover-content { padding-block: 8px; }
+  .cover-diya { width: 34px; height: 34px; margin: 6px auto 2px; }
+  .cover h1 { font-size: clamp(34px, 6svh, 46px); margin-top: 6px; }
+  .cover-date { margin: 8px 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition: none !important; }
