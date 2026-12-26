@@ -36,9 +36,10 @@ Replacing photos
 
 Couple guides
   The temple and both green invitations use couple-welcome.webp at the entrance.
-  After the wedding details, the bride's green invitation uses
-  priyanka-invite-gesture.webp. The groom's green and temple invitations
-  keep dheeraj-invite-gesture.webp.
+  The bride's green invitation lists Priyanka first and uses
+  priyanka-invite-gesture.webp below the family photo in "Invited by".
+  The groom's green and temple invitations use dheeraj-invite-gesture.webp
+  after the wedding details.
   The curtain reveal uses couple-scroll.webp when it comes into view.
   The blessing section uses couple-talambralu.webp to show the rice exchange.
   The blessing button still triggers the interactive rice shower.

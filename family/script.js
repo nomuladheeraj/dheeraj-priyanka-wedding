@@ -4,18 +4,39 @@
   document.body.classList.add("js");
 
   const isBride = new URLSearchParams(window.location.search).get("side") === "bride";
+  const coupleNames = isBride ? "Priyanka & Dheeraj" : "Dheeraj & Priyanka";
   if (isBride) {
     document.querySelectorAll("[data-bride-text]").forEach((element) => {
       element.textContent = element.dataset.brideText;
     });
     document.querySelectorAll("img[data-bride-src]").forEach((image) => {
       image.src = image.dataset.brideSrc;
-      if (image.dataset.brideAlt) image.alt = image.dataset.brideAlt;
+    });
+    document.querySelectorAll("img[data-bride-alt]").forEach((image) => {
+      image.alt = image.dataset.brideAlt;
     });
     document.querySelectorAll("source[data-bride-srcset]").forEach((source) => {
       source.dataset.srcset = source.dataset.brideSrcset;
     });
     document.querySelectorAll("[data-groom-only]").forEach((element) => element.remove());
+
+    const [groom, ampersand, bride] = document.querySelector(".invite-couple").children;
+    groom.before(bride, ampersand);
+    const homeLink = document.querySelector(".sitebar .monogram");
+    homeLink.setAttribute("aria-label", homeLink.dataset.brideLabel);
+
+    const guide = document.querySelector(".couple-guide-tour");
+    const weddingDetailsStop = document.querySelector("#invited-by .guide-next-stop");
+    const eventsLink = guide.querySelector(".guide-next");
+    eventsLink.replaceWith(weddingDetailsStop.firstElementChild);
+    guide.replaceWith(weddingDetailsStop);
+    weddingDetailsStop.append(eventsLink);
+    document.querySelector("#invited-by .family-photo-frame").after(guide);
+
+    const calendarLink = document.querySelector("#addToCalendar");
+    const calendarUrl = new URL(calendarLink.href);
+    calendarUrl.searchParams.set("text", `Wedding of ${coupleNames}`);
+    calendarLink.href = calendarUrl.href;
   }
 
   const cover = document.querySelector("#cover");
@@ -230,7 +251,7 @@
     showerTalambralu();
     showerCount += 1;
     blessingResponse.textContent = showerCount === 1
-      ? "A shower of blessings for Dheeraj & Priyanka. Thank you!"
+      ? `A shower of blessings for ${coupleNames}. Thank you!`
       : `${showerCount} showers of blessings! The couple feels the love.`;
     blessingButton.classList.remove("pulse");
     void blessingButton.offsetWidth;
@@ -257,10 +278,10 @@
   shareButton.addEventListener("click", async () => {
     const url = new URL(window.location.pathname, window.location.origin);
     if (isBride) url.searchParams.set("side", "bride");
-    const text = "You're invited to the wedding of Dheeraj & Priyanka · 31 Dec 2026, 7:11 PM · B Convention Center, Jaggayyapeta";
+    const text = `You're invited to the wedding of ${coupleNames} · 31 Dec 2026, 7:11 PM · B Convention Center, Jaggayyapeta`;
     if (navigator.share) {
       try {
-        await navigator.share({ title: "Dheeraj & Priyanka · Wedding Invitation", text, url: url.href });
+        await navigator.share({ title: `${coupleNames} · Wedding Invitation`, text, url: url.href });
         return;
       } catch (error) {
         if (error.name === "AbortError") return;
