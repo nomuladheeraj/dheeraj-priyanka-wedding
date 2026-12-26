@@ -297,6 +297,14 @@ body.opened .welcome-portrait.is-visible::after { animation: gold-sweep 7s ease-
 .ornament-rule { display: flex; align-items: center; gap: 18px; width: min(330px, 75vw); margin: 32px auto 0; color: #a88342; }
 .ornament-rule::before, .ornament-rule::after { content: ""; height: 1px; flex: 1; background: rgba(114,91,47,.35); }
 
+.invited-by { padding: clamp(75px, 10vw, 120px) max(8vw, 24px); color: var(--ivory); background: #103b35; text-align: center; }
+.invited-by-inner { max-width: 900px; margin: 0 auto; }
+.invited-by h2 { margin: 0; font: 500 clamp(38px, 5vw, 56px)/1.05 var(--serif); }
+.invited-by-copy { margin: 12px 0 0; color: rgba(247,241,228,.76); font-size: 18px; font-style: italic; }
+.family-photo-frame { margin: 34px 0 0; padding: 9px; border: 1px solid rgba(223,184,108,.7); background: rgba(255,255,255,.035); box-shadow: 0 20px 60px rgba(0,0,0,.22); }
+.family-photo-frame img { display: block; width: 100%; height: auto; }
+.family-photo-frame figcaption { padding: 12px 8px 4px; color: var(--gold-light); font: 500 9px/1.5 var(--caps); letter-spacing: .14em; text-transform: uppercase; }
+
 .celebration { padding: clamp(75px, 10vw, 120px) max(8vw, 24px); background: #0c302a; }
 .celebration-heading { margin: 0 auto 42px; text-align: center; }
 .celebration-heading h2, .moments-heading h2 { margin: 0; font: 500 clamp(38px, 5vw, 56px)/1.05 var(--serif); }
@@ -490,7 +498,7 @@ body.js .ritual-card:nth-child(4), body.js .photo-card:nth-child(4) { transition
 }
 @media (max-width: 480px) {
   .sitebar { height: 60px; padding: 0 16px; }
-  .sitebar nav { gap: 13px; }
+  .sitebar nav { gap: 10px; }
   .sitebar nav a { font-size: 7px; letter-spacing: .05em; }
   .nav-date { display: none; }
   .vertical-note { display: none; }

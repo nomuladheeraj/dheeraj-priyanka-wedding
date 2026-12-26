@@ -12,6 +12,7 @@ Contents
   thumb.jpg    link preview image (1200x630)
   assets/      shared engagement photos, couple animations, and background MP3
   family/      family invitation with its own style.css and script.js (uses ../assets/)
+  assets/invited-by-family.jpg  family photograph shown on the green invitation
 
 The /family/ page is not linked from the main invitation and asks search engines
 not to index it. Anyone with the link can still open it.
