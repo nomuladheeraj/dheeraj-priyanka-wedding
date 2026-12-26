@@ -2,9 +2,10 @@
 =======================================================
 
 Pages
-  /           main temple invitation (index.html) - share with all guests
-  /family/    green invitation with the extra pre-wedding events - close family only
-  /classic/   earlier classic design
+  /                    main temple invitation (index.html) - share with all guests
+  /family/             green invitation from the groom's family
+  /family/?side=bride  green invitation from the bride's family
+  /classic/            earlier classic design
 
 Contents
   index.html   main temple invitation (open it in a browser to preview)
@@ -14,19 +15,22 @@ Contents
   family/      family invitation with its own style.css and script.js (uses ../assets/)
   assets/invited-by-family.jpg  family photograph shown on the green invitation
 
-The /family/ page is not linked from the main invitation and asks search engines
-not to index it. Anyone with the link can still open it.
+Neither green invitation is linked from the main invitation, and both ask
+search engines not to index them. Anyone with a link can still open either one.
 
 Hosting
   The repository root is published with GitHub Pages.
   If the public URL changes, update og:url and og:image in index.html.
 
 Family events
-  Edit the "events" section in family/index.html. Mehandi, Odugu & Snathakam,
-  and Vratam use 10:00 AM as a placeholder. Haldi follows Pellikoduku.
+  Edit the "events" section in family/index.html. Bride-specific copy and venues
+  use data-bride-text. Odugu & Snathakam appear only on the groom's invitation.
+  Mehandi, Odugu & Snathakam, and Vratam use 10:00 AM as a placeholder.
+  Haldi follows Pellikoduku or Pellikuthuru.
 
 Replacing photos
   Both invitations share the photos in assets/.
+  Both green versions temporarily use the same engagement family portrait.
   The original "How it began" portrait is how-it-began.jpg.
 
 Couple guides

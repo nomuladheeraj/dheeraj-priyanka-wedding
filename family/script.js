@@ -3,6 +3,14 @@
 
   document.body.classList.add("js");
 
+  const isBride = new URLSearchParams(window.location.search).get("side") === "bride";
+  if (isBride) {
+    document.querySelectorAll("[data-bride-text]").forEach((element) => {
+      element.textContent = element.dataset.brideText;
+    });
+    document.querySelectorAll("[data-groom-only]").forEach((element) => element.remove());
+  }
+
   const cover = document.querySelector("#cover");
   const openButton = document.querySelector("#openInvitation");
   const sitebar = document.querySelector(".sitebar");
@@ -240,11 +248,12 @@
   const shareButton = document.querySelector("#shareButton");
   const shareStatus = document.querySelector("#shareStatus");
   shareButton.addEventListener("click", async () => {
-    const url = window.location.href.split("#")[0].split("?")[0];
+    const url = new URL(window.location.pathname, window.location.origin);
+    if (isBride) url.searchParams.set("side", "bride");
     const text = "You're invited to the wedding of Dheeraj & Priyanka · 31 Dec 2026, 7:11 PM · B Convention Center, Jaggayyapeta";
     if (navigator.share) {
       try {
-        await navigator.share({ title: "Dheeraj & Priyanka · Wedding Invitation", text, url });
+        await navigator.share({ title: "Dheeraj & Priyanka · Wedding Invitation", text, url: url.href });
         return;
       } catch (error) {
         if (error.name === "AbortError") return;

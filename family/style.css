@@ -471,7 +471,7 @@ body.js .ritual-card:nth-child(4), body.js .photo-card:nth-child(4) { transition
 .event-date strong { color: var(--gold-light); font: 400 48px/1 var(--serif); }
 .event-date span { margin-top: 4px; color: rgba(247,241,228,.66); font: 500 8px/1.5 var(--caps); letter-spacing: .14em; text-transform: uppercase; white-space: nowrap; }
 .event-body h3 { margin: 0; color: var(--ivory); font: 500 clamp(25px, 3vw, 31px)/1.15 var(--serif); }
-.event-body h3 span { margin-left: 8px; color: var(--gold); font: 400 .62em/1 "Noto Serif Telugu", var(--serif); }
+.event-body h3 [lang="te"] { margin-left: 8px; color: var(--gold); font: 400 .62em/1 "Noto Serif Telugu", var(--serif); }
 .event-meta { margin: 6px 0 6px; color: var(--gold); font: 500 9px/1.5 var(--caps); letter-spacing: .12em; text-transform: uppercase; }
 .event-body p:last-child { margin: 0; color: rgba(247,241,228,.72); font-size: 17px; }
 .event-item-main { position: relative; margin: 0 -18px; padding-right: 18px; padding-left: 18px; background: rgba(223,184,108,.08); }
@@ -504,7 +504,7 @@ body.js .ritual-card:nth-child(4), body.js .photo-card:nth-child(4) { transition
   .vertical-note { display: none; }
   .event-item { grid-template-columns: 62px 1fr; gap: 16px; }
   .event-date strong { font-size: 38px; }
-  .event-body h3 span { display: block; margin: 5px 0 0; }
+  .event-body h3 [lang="te"] { display: block; margin: 5px 0 0; }
   .welcome { padding-top: 96px; }
   .hero-toranam { height: 64px; }
   .hero-toranam .leaf { height: 40px; }
