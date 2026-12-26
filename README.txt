@@ -32,6 +32,7 @@ Family events
 Replacing photos
   The groom's green invitation uses assets/invited-by-family.jpg.
   The bride's green invitation uses assets/invited-by-bride.jpg.
+  Its welcome portrait uses assets/bride-welcome-portrait.jpg.
   The original "How it began" portrait is how-it-began.jpg.
 
 Couple guides
