@@ -35,8 +35,10 @@ Replacing photos
   The original "How it began" portrait is how-it-began.jpg.
 
 Couple guides
-  Both invitations use couple-welcome.webp at the entrance.
-  Dheeraj's solo guide uses dheeraj-invite-gesture.webp after the wedding details.
+  The temple and both green invitations use couple-welcome.webp at the entrance.
+  After the wedding details, the bride's green invitation uses
+  priyanka-invite-gesture.webp. The groom's green and temple invitations
+  keep dheeraj-invite-gesture.webp.
   The curtain reveal uses couple-scroll.webp when it comes into view.
   The blessing section uses couple-talambralu.webp to show the rice exchange.
   The blessing button still triggers the interactive rice shower.
