@@ -8,6 +8,9 @@
     document.querySelectorAll("[data-bride-text]").forEach((element) => {
       element.textContent = element.dataset.brideText;
     });
+    const familyPhoto = document.querySelector(".family-photo-frame img");
+    familyPhoto.src = familyPhoto.dataset.brideSrc;
+    familyPhoto.alt = "Dheeraj and Priyanka with the Voruganti family at their engagement";
     document.querySelectorAll("[data-groom-only]").forEach((element) => element.remove());
   }
 

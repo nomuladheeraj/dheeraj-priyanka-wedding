@@ -14,6 +14,7 @@ Contents
   assets/      shared engagement photos, couple animations, and background MP3
   family/      family invitation with its own style.css and script.js (uses ../assets/)
   assets/invited-by-family.jpg  family photograph shown on the green invitation
+  assets/invited-by-bride.jpg   latest Downloads photo shown on the bride's invitation
 
 Neither green invitation is linked from the main invitation, and both ask
 search engines not to index them. Anyone with a link can still open either one.
@@ -29,8 +30,8 @@ Family events
   Haldi follows Pellikoduku or Pellikuthuru.
 
 Replacing photos
-  Both invitations share the photos in assets/.
-  Both green versions temporarily use the same engagement family portrait.
+  The groom's green invitation uses assets/invited-by-family.jpg.
+  The bride's green invitation uses assets/invited-by-bride.jpg.
   The original "How it began" portrait is how-it-began.jpg.
 
 Couple guides
