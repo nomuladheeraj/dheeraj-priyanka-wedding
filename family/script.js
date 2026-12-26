@@ -3,10 +3,10 @@
 
   document.body.classList.add("js");
 
-  const isBride = new URLSearchParams(window.location.search).get("side") === "bride";
+  const isBride = document.documentElement.dataset.inviteSide === "bride";
   const coupleNames = isBride ? "Priyanka & Dheeraj" : "Dheeraj & Priyanka";
   if (isBride) {
-    document.querySelectorAll("[data-bride-text]").forEach((element) => {
+    document.body.querySelectorAll("[data-bride-text]").forEach((element) => {
       element.textContent = element.dataset.brideText;
     });
     document.querySelectorAll("img[data-bride-src]").forEach((image) => {

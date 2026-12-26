@@ -23,6 +23,8 @@ body {
   font: 18px/1.6 var(--serif);
 }
 body.js:not(.opened) { overflow: hidden; }
+:root:not([data-invite-side="bride"]) [data-opening-side="bride"],
+:root[data-invite-side="bride"] [data-opening-side="groom"] { display: none; }
 img { display: block; max-width: 100%; }
 a { color: inherit; }
 button { font: inherit; }

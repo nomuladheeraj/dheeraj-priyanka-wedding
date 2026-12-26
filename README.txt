@@ -38,6 +38,7 @@ Couple guides
   The temple and both green invitations use couple-welcome.webp at the entrance.
   The bride's green invitation lists Priyanka first and uses
   priyanka-invite-gesture.webp below the family photo in "Invited by".
+  The cover and welcome name order are set before the main script loads.
   The groom's green and temple invitations use dheeraj-invite-gesture.webp
   after the wedding details.
   The curtain reveal uses couple-scroll.webp when it comes into view.
